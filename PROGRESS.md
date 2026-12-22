@@ -4,3 +4,8 @@
 - [x] 17:42 12-22 从断点续做 34：此前只有 2 张图（保留，未重新生成）；补 lib/core.js（25 条价格、解析、对照、导出）、工具三页、t1 28/28、t3 PapaParse/frictionless/polars、内容、生成器、样式
 - [x] 17:44 t5 本地 33/33；5 轮去 AI 味（R1–R5）记录完成
 - [x] 17:44 本地完成，准备建仓推送
+- [x] 17:45 建仓 chat-34-pet-aftercare-price-db：{'id':'1506904116','url':'https://github.com/wulinjun007/chat-34-pet-aftercare-price-db'}
+- [x] 17:48 推 main、建 gh-pages、推 gh-pages（含 .nojekyll）
+- [x] 17:50 curl HEAD 线上 47 个已发布文件，非 200：0（首次统计混入了未发布的本地软链和调试脚本，已剔除）
+- [x] 17:51 线上浏览器测试 t5 33/33；head_check 加汇总行，重新生成页面验证区
+- [x] 17:53 推送验证结果更新（index/report/README/PROGRESS/head_check/t5_live_result）到 main 与 gh-pages

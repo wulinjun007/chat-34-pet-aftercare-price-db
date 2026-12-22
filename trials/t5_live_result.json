@@ -1,0 +1,173 @@
+{
+ "base": "https://wulinjun007.github.io/chat-34-pet-aftercare-price-db/",
+ "at": "2026-12-22T09:51:09.687Z",
+ "passed": 33,
+ "total": 33,
+ "checks": [
+  {
+   "name": "需求库默认列出 25 条",
+   "ok": true,
+   "detail": "25"
+  },
+  {
+   "name": "每行都有哈维球",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "按类别筛「纪念画像」剩 6 条",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "name": "按类型筛「附加项」剩 3 条",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "name": "搜索「毛毡」有结果且少于全部",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "name": "搜不到时显示空状态",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "下载 CSV：BOM + 25 行 + 来源标注",
+   "ok": true,
+   "detail": "pet-memorial-prices-20261222.csv"
+  },
+  {
+   "name": "筛选后导出的 CSV 只含筛选结果（6 条）",
+   "ok": true,
+   "detail": "7"
+  },
+  {
+   "name": "下载 JSON：25 条价格、5 类",
+   "ok": true,
+   "detail": "pet-memorial-db-20261222.json"
+  },
+  {
+   "name": "「看这一类」展开需求、范围和争议",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "提问清单：善后服务 5 条争议，每条配一个问题",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "name": "勾选后进度变为 1 / 5",
+   "ok": true,
+   "detail": "宠物纪念与善后服务：已确认 1 / 5"
+  },
+  {
+   "name": "切到相册类：3 条争议",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "下载提问清单：5 个类别标题，已勾选项为 [x]",
+   "ok": true,
+   "detail": "pet-memorial-questions-20261222.md"
+  },
+  {
+   "name": "刷新后勾选还在（只存本机）",
+   "ok": true,
+   "detail": "宠物纪念与善后服务：已确认 1 / 5"
+  },
+  {
+   "name": "清空勾选后回到 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "对照页为空时提示先填一项",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "示例报价：在区间内 / 高于区间 / 在区间内",
+   "ok": true,
+   "detail": "在区间内,高于区间,在区间内"
+  },
+  {
+   "name": "合计 7688 元",
+   "ok": true,
+   "detail": "合计 7688 元（3 项有效金额）。"
+  },
+  {
+   "name": "高于区间时给出可以问的问题",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "加一项后有 4 行",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "负金额标「金额无效」且不计入合计",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "删除一项后剩 3 行",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "选港币参考项时标「币种不同」",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "方向键能切换标签页（循环回第一页）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "验证只在最后一节 #verify",
+   "ok": true,
+   "detail": "s01,s02,s03,s04,tool,s06,s07,s08,s09,verify"
+  },
+  {
+   "name": "页面标注「AI 生成」和「来源：用户 Grok 对话，未独立核验」",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "全部图片加载成功",
+   "ok": true,
+   "detail": "23 张"
+  },
+  {
+   "name": "axe（WCAG 2.1 AA）0 项违规",
+   "ok": true,
+   "detail": "通过 33 条规则"
+  },
+  {
+   "name": "没有 JS 报错",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "不请求外部资源",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "没有 4xx/5xx",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "手机宽 390px 无横向溢出",
+   "ok": true,
+   "detail": "0px"
+  }
+ ]
+}
