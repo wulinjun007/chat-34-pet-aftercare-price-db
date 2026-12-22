@@ -3,7 +3,7 @@
 - 仓库：https://github.com/wulinjun007/chat-34-pet-aftercare-price-db
 - 线上：https://wulinjun007.github.io/chat-34-pet-aftercare-price-db/
 - 视觉风格：消费测评刊 · 哈维球评分表（纸白底、测评橙版头、墨黑粗细表格线、哈维球（四分圆）表示「对话是否给出可比较的数字区间」、好 / 差评级色（绿 / 红），无渐变）
-- 生成时间：2026-12-22 17:44（上海时间）
+- 生成时间：2026-12-22 17:51（上海时间）
 
 ## 01 需求
 
@@ -231,6 +231,8 @@ cd trials && ../../_w2930/venv/bin/python t3_polars.py
 | t3 frictionless 5.21.0 结构校验 | 本站 CSV 通过；故意做坏的一份被发现（missing-cell 第 3 行、extra-cell 第 5 行） | trials/t3_frictionless.json |
 | t3 polars 2.2.0 汇总 | 25 行 × 12 列；各类条数 善后协调与情绪支持 2、宠物纪念与善后服务 8、相册与相框类 3、纪念用品 6、纪念画像 6；人民币且有下限 18 条 | trials/t3_polars.json |
 | t5 页面与工具（本地，Chromium） | 33/33 通过 | trials/t5_result.json |
+| t5 页面与工具（线上地址） | 33/33 通过 | trials/t5_live_result.json |
+| curl -sI 线上全部文件 | # 汇总：47 个文件，非 200：0（2026-12-22 17:51 Asia/Shanghai） | trials/head_check.txt |
 
 ### 需要你确认或操作
 
