@@ -9,3 +9,5 @@
 - [x] 17:50 curl HEAD 线上 47 个已发布文件，非 200：0（首次统计混入了未发布的本地软链和调试脚本，已剔除）
 - [x] 17:51 线上浏览器测试 t5 33/33；head_check 加汇总行，重新生成页面验证区
 - [x] 17:53 推送验证结果更新（index/report/README/PROGRESS/head_check/t5_live_result）到 main 与 gh-pages
+- [x] 17:59 验证结果已推 main 与 gh-pages；线上复检：curl HEAD 53 个已发布文件全部 200，线上 t5 33/33；head_check 汇总改为全量
+- [x] 17:59 最终同步：全量 head_check 与复检记录推 main 与 gh-pages
