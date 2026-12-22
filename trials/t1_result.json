@@ -1,0 +1,146 @@
+{
+ "passed": 28,
+ "total": 28,
+ "results": [
+  {
+   "name": "5 个类别",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "25 条价格记录，编号不重复",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "每条记录的类别都存在",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "需求类型共 21 条（4+5+4+4+4）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "常见争议共 19 条（5+4+3+4+3）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "解析器从价格原文复算出的上下限与录入值全部一致",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "「万」换算：1万–2万元/天 → 10000–20000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "「3000–2万元/年」→ 3000–20000，单位年",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "「5000–10000+元」识别为上限开放",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "「数百至数千元」不当成数字区间",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "基础档 200–1500 与标准档 1500–4000 首尾相接",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "标准档上限 4000 低于高端档下限 5000（中间有空档）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "按类别筛选：纪念画像 6 条",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "按类型筛选：附加项 3 条",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "搜索「毛毡」能找到",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "搜索 + 类别同时生效",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "报价 800 对基础档 → 在区间内",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "报价 100 对基础档 → 低于区间",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "报价 4500 对标准档 → 高于区间",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "报价 2000 对超度「1888 元起」 → 在区间内",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "生命晶石只有量级 → 无数字区间",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "港币参考不直接比较",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "负数金额 → 金额无效，不计入合计",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "合计 = 各行相加",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "CSV 带 BOM、26 行（表头 + 25）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "CSV 防公式注入：以 = 开头的单元格加单引号",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "CSV 含逗号的字段加引号",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "CSV 每行都带来源标注",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

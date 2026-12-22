@@ -1,0 +1,21 @@
+{
+ "frictionless": "5.21.0",
+ "good": {
+  "valid": true,
+  "errors": []
+ },
+ "broken": {
+  "valid": false,
+  "errors": [
+   {
+    "type": "missing-cell",
+    "row": 3
+   },
+   {
+    "type": "extra-cell",
+    "row": 5
+   }
+  ]
+ },
+ "brokenDetected": true
+}

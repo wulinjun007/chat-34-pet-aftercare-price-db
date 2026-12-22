@@ -1,0 +1,26 @@
+<div class="tool-tabs" role="tablist" aria-label="宠物纪念服务需求库">
+<button role="tab" id="tab-a" aria-controls="pane-a" aria-selected="true">需求库</button>
+<button role="tab" id="tab-b" aria-controls="pane-b" aria-selected="false" tabindex="-1">争议与提问清单</button>
+<button role="tab" id="tab-c" aria-controls="pane-c" aria-selected="false" tabindex="-1">报价对照</button>
+</div>
+<div class="pane" id="pane-a" role="tabpanel" aria-labelledby="tab-a">
+ <div class="row pick"><label for="d-cat">类别</label><select id="d-cat"><option value="">全部</option></select><label for="d-kind">类型</label><select id="d-kind"><option value="">全部</option></select><label for="d-q">搜索</label><input id="d-q" type="search" placeholder="例如 毛毡、寄存、港币"></div>
+ <p id="d-n" class="small" aria-live="polite"></p>
+ <div class="tw" tabindex="0" role="region" aria-label="价格记录"><table id="d-table"><thead><tr><th>编号</th><th>类别</th><th>项目</th><th>价格（对话原文）</th><th>构成 / 说明</th><th>对照</th></tr></thead><tbody id="d-body"></tbody></table></div>
+ <p class="hint">价格全部来自对话整理，来源：用户 Grok 对话，未独立核验。这里只帮你看清「包含什么、按什么计价」，不代表任何机构的实际报价。</p>
+ <div class="row"><button type="button" id="b-csv">下载当前筛选结果（CSV）</button><button type="button" id="b-json">下载全部数据（JSON）</button></div>
+ <div id="d-detail" class="detail" hidden></div>
+</div>
+<div class="pane" id="pane-b" role="tabpanel" aria-labelledby="tab-b" hidden>
+ <p class="hint">按类别列出对话里整理的常见争议，每条争议配一个可以问机构的问题。勾选你已经问过、得到书面答复的项，进度只存在本机。</p>
+ <div class="row pick"><label for="q-cat">类别</label><select id="q-cat"></select></div>
+ <ul id="q-list" class="checklist"></ul>
+ <p id="q-sum" class="small" aria-live="polite"></p>
+ <div class="row"><button type="button" class="btn-main" id="b-qmd">下载提问清单（Markdown）</button><button type="button" id="b-qreset">清空勾选</button></div>
+</div>
+<div class="pane" id="pane-c" role="tabpanel" aria-labelledby="tab-c" hidden>
+ <p class="hint">把机构给你的报价逐项填进来，选一个对话里的对应项目，看这一项落在对话区间的哪里。区间来自对话、未独立核验，只能当作提问的线索，不是判断贵贱的标准。</p>
+ <div id="q-lines" class="qlines"></div>
+ <div class="row"><button type="button" id="b-add">加一项</button><button type="button" id="b-qdemo">填入示例报价（虚构）</button><button type="button" class="btn-main" id="b-cmp">对照</button></div>
+ <div id="c-out" aria-live="polite"></div>
+</div>
