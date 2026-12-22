@@ -1,6 +1,10 @@
 200 .nojekyll
+200 LICENSE
 200 PROGRESS.md
 200 README.md
+200 _content.py
+200 _gen_site.py
+200 _rounds.py
 200 _tool.html
 200 app.js
 200 index.html
@@ -33,6 +37,7 @@
 200 samples/ranked-repos.json
 200 samples/raw-info.json
 200 styles.css
+200 trials/head_check.txt
 200 trials/t1_core.js
 200 trials/t1_result.json
 200 trials/t3_export.js
@@ -43,6 +48,7 @@
 200 trials/t3_polars.json
 200 trials/t3_polars.py
 200 trials/t5_first.json
+200 trials/t5_live_result.json
 200 trials/t5_page.mjs
 200 trials/t5_result.json
-# 汇总：47 个文件，非 200：0（2026-12-22 17:51 Asia/Shanghai）
+# 汇总：53 个已发布文件，非 200：0（2026-12-22 17:59 Asia/Shanghai，更新推送后全量复检）
